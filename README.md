@@ -1,5 +1,9 @@
-# Portfolio V10.0
+**About Me**
 
-Upload the files to the root of your GitHub Pages repository. Open `index.html` in Chrome/Edge for an offline preview. Animations run in the browser without external JavaScript or image dependencies. The motion button in the header toggles continuous animation.
+I am an MSc student in **Advanced Mechatronics Engineering** at Polytech Annecy-Chambéry, Université Savoie Mont Blanc, France, with a background in mechatronics engineering.My academic and research experience focuses on **computer vision, deep learning, and image processing**, alongside practical work in robotics and mechatronic systems.  I am seeking a **six-month research internship (March–August 2027)** in France, where I can apply my technical skills, contribute to ongoing research, and further develop my experience.
 
-Research article links go to the publisher DOI where verified; the ICASE crop paper links to an existing publication record and conference proceedings, without inventing a DOI.
+### Links
+
+- **Portfolio:** https://syed-ali-ishaq.github.io/
+- **LinkedIn:** https://www.linkedin.com/in/syed-ali-ishaq/
+- **Google Scholar:** https://scholar.google.fr/citations?user=oDPC_y8AAAAJ
